@@ -304,3 +304,4 @@ import { EffectComposer, CustomEffect } from '@react-three/postprocessing'
 ---
 
 ⭐ 如果这个项目对您有帮助，请不要忘记给它一个星标！
+# codebuddy_threejs
