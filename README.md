@@ -298,8 +298,8 @@ import { EffectComposer, CustomEffect } from '@react-three/postprocessing'
 
 如果您有任何问题或建议，请通过以下方式联系：
 
-- 创建 [Issue](https://github.com/yourusername/react-threejs-template/issues)
-- 发送邮件到 your.email@example.com
+- 创建 [Issue](https://github.com/xin-cyber/codebuddy_threejs/issues)
+- 发送邮件到 jinxincandor@163.com
 
 ---
 
